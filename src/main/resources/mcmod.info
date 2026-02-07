@@ -1,0 +1,16 @@
+[
+{
+  "modid": "mediacontrol",
+  "name": "Media Control",
+  "description": "Add a variety of VLC-based screens to Minecraft.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["CSX8600"],
+  "credits": "VLC dudes",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
