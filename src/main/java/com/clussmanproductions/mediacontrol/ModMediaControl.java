@@ -14,7 +14,7 @@ public class ModMediaControl
     public static final String NAME = "Media Control";
     public static final String VERSION = "0.0.1";
 
-    private static Logger logger;
+    public static Logger logger;
 
     @EventHandler
     public void preInit(FMLPreInitializationEvent event)

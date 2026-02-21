@@ -1,0 +1,28 @@
+{
+	"forge_marker": 1,
+	"defaults": {
+		"model": "mediacontrol:projector"
+	},
+	"variants": {
+		"normal": [{}],
+		"inventory": [{}],
+		"facing": {
+			"north": {"model": "mediacontrol:projector"},
+			"west":
+			{
+				"model": "mediacontrol:projector",
+				"y": 90
+			},
+			"south":
+			{
+				"model": "mediacontrol:projector",
+				"y": 180
+			},
+			"east":
+			{
+				"model": "mediacontrol:projector",
+				"y": 270
+			}
+		}
+	}
+}
